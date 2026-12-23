@@ -1,0 +1,2 @@
+Academic Model saved. MAE: 0.3750, R2: 0.6660
+Employability Model saved. MAE: 5.7000, R2: 0.7343
